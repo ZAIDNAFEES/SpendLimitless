@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — ClearSpend</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #faf9f6;
+        --card: #ffffff;
+        --text: #18181b;
+        --muted: #52525b;
+        --border: #e4e4e7;
+        --accent: #4f46e5;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #09090b;
+          --card: #18181b;
+          --text: #f4f4f5;
+          --muted: #a1a1aa;
+          --border: #27272a;
+          --accent: #818cf8;
+        }
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 24px 16px 56px;
+      }
+      main {
+        max-width: 740px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 28px 24px;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 1.5rem;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.875rem;
+        margin-bottom: 24px;
+      }
+      h2 {
+        margin: 24px 0 8px;
+        font-size: 1.05rem;
+      }
+      p, li {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 500;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-bottom: 20px;
+        font-size: 0.875rem;
+      }
+      .callout {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px 16px;
+        margin: 16px 0;
+        background: var(--bg);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="nav">
+        <a href="/">← Back to ClearSpend</a>
+        <a href="/terms.html">Terms of Use</a>
+        <a href="/delete-data.html">Data Deletion</a>
+      </div>
+
+      <h1>Privacy Policy for ClearSpend</h1>
+      <p class="meta">Effective Date: December 27, 2026 · Package ID: app.clearspend.twa</p>
+
+      <p>
+        ClearSpend (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the App&rdquo;) is a personal
+        expense tracker, bank/UPI SMS parser, and recurring subscription manager designed for
+        offline-first personal use. We respect your financial privacy and operate on a strict
+        <strong>local-only data</strong> architecture.
+      </p>
+
+      <div class="callout">
+        <strong>Summary for Google Play Data Safety:</strong> ClearSpend collects <strong>no</strong>
+        personal or financial data on external servers and shares <strong>no</strong> user data with
+        third parties. All records stay on your device unless you manually export them.
+      </div>
+
+      <h2>1. Information You Enter &amp; How It Is Stored</h2>
+      <p>
+        ClearSpend allows you to enter expenses, monthly budgets, subscriptions, currency choices,
+        and theme preferences. It also allows you to paste bank or UPI SMS text into the app to
+        extract merchant names, categories, and amounts.
+      </p>
+      <ul>
+        <li>
+          <strong>100% On-Device Storage:</strong> All entries are saved strictly on your device in
+          local storage (<code>localStorage</code>). ClearSpend has no user accounts, cloud
+          databases, or external tracking servers.
+        </li>
+        <li>
+          <strong>On-Device SMS Text Parsing:</strong> Any SMS or transaction text you paste is
+          processed locally inside the app using deterministic pattern matching and is never sent
+          over the internet.
+        </li>
+      </ul>
+
+      <h2>2. Device Permissions &amp; Restricted Access</h2>
+      <p>ClearSpend follows Google Play&apos;s least-privilege permission standards:</p>
+      <ul>
+        <li>
+          <strong>No SMS Read Permission:</strong> ClearSpend does <strong>not</strong> request
+          <code>READ_SMS</code>, <code>RECEIVE_SMS</code>, or notification-listener permissions.
+          Only text you explicitly paste is processed.
+        </li>
+        <li>
+          <strong>No Background Tracking:</strong> ClearSpend does not request Location, Contacts,
+          Camera, Microphone, Call Logs, or Advertising ID permissions.
+        </li>
+      </ul>
+
+      <h2>3. Third-Party Services, Analytics &amp; Monetization</h2>
+      <p>
+        ClearSpend embeds <strong>no</strong> third-party behavioral analytics SDKs, crash-reporting
+        trackers, or marketing pixels, and never sells your personal financial ledger. Static web
+        fonts and application assets are cached locally by the service worker for offline use. If
+        optional paid upgrades or subscriptions are offered through Google Play, payment processing
+        is handled exclusively by Google Play Billing without exposing your ledger entries.
+      </p>
+
+      <h2>4. Financial Features &amp; Non-Advisory Disclaimer</h2>
+      <p>
+        ClearSpend is strictly a personal expense ledger and budgeting tool. ClearSpend is
+        <strong>not</strong> a bank, lender, payment processor, credit provider, or licensed
+        financial/tax advisor, and does not execute real-money transactions or access bank APIs.
+      </p>
+
+      <h2>5. Data Retention, Export &amp; Deletion</h2>
+      <ul>
+        <li>
+          <strong>Retention:</strong> Your data remains on your device only for as long as you keep
+          it in the App.
+        </li>
+        <li>
+          <strong>Backup &amp; Export:</strong> You can export transactions to CSV or download a full
+          JSON backup from <em>Settings → Backup Data</em>.
+        </li>
+        <li>
+          <strong>Deletion:</strong> You can permanently delete all saved data at any time inside
+          the App via <em>Settings → Clear All Saved Data</em>, or by clearing app storage /
+          uninstalling the App. Detailed steps are available on our
+          <a href="/delete-data.html">Data Deletion Guide</a>.
+        </li>
+      </ul>
+
+      <h2>6. Children&apos;s Privacy</h2>
+      <p>
+        ClearSpend is not directed to children under the age of 13 and does not knowingly collect
+        personal information from children.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        If we update ClearSpend&apos;s features or data handling practices, we will update this
+        Privacy Policy and revise the Effective Date above before publishing the update.
+      </p>
+
+      <h2>8. Developer Contact</h2>
+      <p>
+        For privacy questions, support, or Play Store inquiries, contact:
+        <a href="mailto:swapskillceo@gmail.com">swapskillceogmail.com</a>
+      </p>
+    </main>
+  </body>
+</html>

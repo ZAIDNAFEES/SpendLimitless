@@ -1,0 +1,6 @@
+{
+  "name": "ClearSpend",
+  "description": "Installable personal expense tracker, bank/UPI SMS parser, and subscription manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

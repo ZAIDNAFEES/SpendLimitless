@@ -1,0 +1,40 @@
+{
+  "packageId": "app.clearspend.twa",
+  "host": "YOUR_VERCEL_DOMAIN.vercel.app",
+  "name": "ClearSpend",
+  "launcherName": "ClearSpend",
+  "display": "standalone",
+  "themeColor": "#4F46E5",
+  "themeColorDark": "#09090B",
+  "navigationColor": "#FFFFFF",
+  "navigationColorDark": "#09090B",
+  "navigationDividerColor": "#E4E4E7",
+  "navigationDividerColorDark": "#27272A",
+  "backgroundColor": "#FAF9F6",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://YOUR_VERCEL_DOMAIN.vercel.app/pwa-512x512.png",
+  "maskableIconUrl": "https://YOUR_VERCEL_DOMAIN.vercel.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 250,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "clearspend"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://YOUR_VERCEL_DOMAIN.vercel.app/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://YOUR_VERCEL_DOMAIN.vercel.app/",
+  "minSdkVersion": 21,
+  "orientation": "portrait-primary",
+  "fingerprints": []
+}
